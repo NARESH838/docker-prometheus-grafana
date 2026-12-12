@@ -25,7 +25,6 @@ Docker Compose is used to build and run the application and monitoring services 
 - Python and Flask
 - Docker
 - Docker Compose
-- GitHub Actions
 - Prometheus
 - cAdvisor
 - Grafana
@@ -43,7 +42,7 @@ Docker Compose is used to build and run the application and monitoring services 
 ## Project Setup
 
 Clone the repository:
-git clone https://github.com/NARESH838/docker-CICD-Monitoring.git
+git clone https://github.com/NARESH838/docker-prometheus-grafana.git
 
 Move into the project directory:
 ls
